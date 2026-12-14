@@ -7,21 +7,21 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Студент 1 |Слесаренок Илья |iliyaxws1945 |
+| Студент 2 |Жизсаров Сафир |Xoko007 |
 
-Тема нашего приложения (из задания 3): `впишите сюда`
+Тема нашего приложения (из задания 3):smart coffee
 
-Ссылка на файл Figma команды (доступ «Anyone with the link → can view»):
+Ссылка на файл Figma команды (тот же файл):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/SsJrYrawgmING1crIG6tut/%D1%84%D0%B8%D0%B3%D0%BC%D0%B0-%D0%B1%D1%80%D0%B0%D1%82%D0%B0%D0%BD?node-id=27-2&t=LSycEnNCTvk1CrIz-1
 ```
 
 Ссылка на прототип (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/proto/SsJrYrawgmING1crIG6tut/%D1%84%D0%B8%D0%B3%D0%BC%D0%B0-%D0%B1%D1%80%D0%B0%D1%82%D0%B0%D0%BD?node-id=111-108&p=f&t=mMJnar0u03FsSu59-1&scaling=min-zoom&content-scaling=fixed&page-id=27%3A2&starting-point-node-id=111%3A108&show-proto-sidebar=1
 ```
 
 ## Что сегодня на паре
